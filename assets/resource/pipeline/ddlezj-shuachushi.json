@@ -3,229 +3,31 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1797147895833,
+            "isModifiedExternally": false,
+            "isDeleted": false,
+            "filePath": "C:\\Users\\Null\\DudulianShuachushi\\assets\\resource\\pipeline\\ddlezj-shuachushi.json",
             "savedViewport": {
-                "x": -2534,
-                "y": 574,
-                "zoom": 0.57
+                "x": -3855,
+                "y": 504,
+                "zoom": 0.86
             },
             "filename": "ddlezj-shuachushi",
             "version": "v2.1.3"
         }
     },
-    "识别角色1": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    55,
-                    174,
-                    179,
-                    143
-                ],
-                "template": [
-                    "角色1.png",
-                    "角色2.png",
-                    "角色3.png"
-                ]
-            }
-        },
-        "next": [
-            "识别角色2"
-        ],
-        "on_error": [
-            "识别角色22"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 4876,
-                "y": -587
-            }
-        }
-    },
-    "2+3": {
-        "action": {
-            "type": "StopTask"
-        },
-        "$__mpe_code": {
-            "position": {
-                "x": 5905,
-                "y": -197
-            }
-        }
-    },
-    "$__mpe_group_识别双彩_ddlezj-shuachushi": {
-        "$__mpe_code": {
-            "position": {
-                "x": 4833,
-                "y": -788
-            },
-            "color": "purple",
-            "childrenLabels": [
-                "识别角色2",
-                "识别角色3",
-                "识别角色22",
-                "识别角色33"
-            ],
-            "width": 1464,
-            "height": 932
-        }
-    },
-    "识别角色2": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    253,
-                    174,
-                    178,
-                    144
-                ],
-                "template": [
-                    "角色1.png",
-                    "角色2.png",
-                    "角色3.png"
-                ]
-            }
-        },
-        "next": [
-            "1+2"
-        ],
-        "on_error": [
-            "回到主页"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5283,
-                "y": -736
-            }
-        }
-    },
-    "识别角色3": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    453,
-                    178,
-                    174,
-                    140
-                ],
-                "template": [
-                    "角色1.png",
-                    "角色2.png",
-                    "角色3.png"
-                ]
-            }
-        },
-        "next": [
-            "1+3"
-        ],
-        "on_error": [
-            "回到主页"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5286,
-                "y": -460
-            }
-        }
-    },
-    "识别角色22": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    253,
-                    174,
-                    178,
-                    144
-                ],
-                "template": [
-                    "角色1.png",
-                    "角色2.png",
-                    "角色3.png"
-                ]
-            }
-        },
-        "next": [
-            "识别角色33"
-        ],
-        "on_error": [
-            "回到主页"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5295,
-                "y": -169
-            }
-        }
-    },
-    "识别角色33": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    453,
-                    178,
-                    174,
-                    140
-                ],
-                "template": [
-                    "角色1.png",
-                    "角色2.png",
-                    "角色3.png"
-                ]
-            }
-        },
-        "next": [
-            "2+3"
-        ],
-        "on_error": [
-            "回到主页"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5641,
-                "y": -151
-            }
-        }
-    },
-    "$__mpe_group_打开属性券_ddlezj-shuachushi": {
-        "$__mpe_code": {
-            "position": {
-                "x": 5701,
-                "y": 2858
-            },
-            "color": "blue",
-            "childrenLabels": [],
-            "width": 1680,
-            "height": 1013
-        }
-    },
-    "$__mpe_group_购买角色券_ddlezj-shuachushi": {
-        "$__mpe_code": {
-            "position": {
-                "x": 4733,
-                "y": 1460
-            },
-            "color": "green",
-            "childrenLabels": [
-                "打开商店"
-            ],
-            "width": 3603,
-            "height": 1184
-        }
-    },
     "$__mpe_group_删掉重来_ddlezj-shuachushi": {
         "$__mpe_code": {
             "position": {
-                "x": 6508,
-                "y": -556
+                "x": 6486,
+                "y": -557
             },
             "color": "gray",
-            "childrenLabels": [],
+            "childrenLabels": [
+                "等待一会"
+            ],
             "width": 1881,
-            "height": 335
+            "height": 497
         }
     },
     "$__mpe_group_建号_ddlezj-shuachushi": {
@@ -236,685 +38,92 @@
             },
             "color": "orange",
             "childrenLabels": [
-                "同意条款"
+                "关掉邮箱",
+                "同意条款",
+                "捏脸进入游戏",
+                "点一下",
+                "输入名字！！！"
             ],
             "width": 5548,
             "height": 363
         }
     },
-    "回到主页": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "回到主页.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "打开菜单"
-        ],
+    "$__mpe_group_打开属性券_ddlezj-shuachushi": {
         "$__mpe_code": {
             "position": {
-                "x": 6560,
-                "y": -451
+                "x": 5701,
+                "y": 2858
+            },
+            "color": "blue",
+            "childrenLabels": [
+                "新建节点80_副本1"
+            ],
+            "width": 1680,
+            "height": 1013
+        }
+    },
+    "$__mpe_group_识别双彩_ddlezj-shuachushi": {
+        "$__mpe_code": {
+            "position": {
+                "x": 4315,
+                "y": -600
+            },
+            "color": "purple",
+            "childrenLabels": [
+                "and完成",
+                "or完成",
+                "任务开始",
+                "识别角色1",
+                "识别角色1失败",
+                "识别角色1失败进入and",
+                "识别角色1成功进入or",
+                "识别角色2",
+                "识别角色3"
+            ],
+            "width": 1845,
+            "height": 1074
+        }
+    },
+    "$__mpe_group_购买角色券_ddlezj-shuachushi": {
+        "$__mpe_code": {
+            "position": {
+                "x": 4851,
+                "y": 1530
+            },
+            "color": "green",
+            "childrenLabels": [
+                "商店第二个",
+                "打开商店"
+            ],
+            "width": 3603,
+            "height": 1184
+        }
+    },
+    "and完成": {
+        "action": {
+            "type": "StopTask"
+        },
+        "focus": {
+            "Node.Action.Starting": "成啦"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 5304,
+                "y": -132
             }
         }
     },
-    "打开菜单": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "打开菜单.png"
-                ]
-            }
-        },
+    "or完成": {
         "action": {
-            "type": "Click"
+            "type": "StopTask"
         },
-        "next": [
-            "打开设置"
-        ],
+        "focus": {
+            "Node.Action.Starting": "成啦"
+        },
         "$__mpe_code": {
             "position": {
-                "x": 6819,
-                "y": -451
-            }
-        }
-    },
-    "打开设置": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    566,
-                    233,
-                    149,
-                    135
-                ],
-                "template": [
-                    "打开设置.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "账户"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 7079,
+                "x": 5307,
                 "y": -483
-            }
-        }
-    },
-    "账户": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    988,
-                    124,
-                    168,
-                    51
-                ],
-                "template": [
-                    "账户.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "删除数据"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 7320,
-                "y": -483
-            }
-        }
-    },
-    "删除数据": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    848,
-                    512,
-                    167,
-                    40
-                ],
-                "template": [
-                    "删除数据.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "确认删除"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 7559,
-                "y": -483
-            }
-        }
-    },
-    "确认删除": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    671,
-                    530,
-                    192,
-                    48
-                ],
-                "template": [
-                    "确认删除.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "等待一会"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 7819,
-                "y": -483
-            }
-        }
-    },
-    "等待一会": {
-        "timeout": 10000,
-        "next": [
-            "同意条款"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 8079,
-                "y": -424
-            }
-        }
-    },
-    "同意条款": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "同意条款.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "游客登录"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 3880,
-                "y": 671
-            }
-        }
-    },
-    "游客登录": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "游客登陆.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "确认登陆"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 4158,
-                "y": 763
-            }
-        }
-    },
-    "确认登陆": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "确认登陆.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "捏脸进入游戏"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 4427,
-                "y": 763
-            }
-        }
-    },
-    "捏脸进入游戏": {
-        "action": {
-            "type": "Swipe",
-            "param": {
-                "begin": [
-                    671,
-                    350,
-                    32,
-                    40
-                ],
-                "end": [
-                    [
-                        447,
-                        350,
-                        51,
-                        46
-                    ]
-                ]
-            }
-        },
-        "next": [
-            "连续点击过剧情！！！"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 4697,
-                "y": 788
-            }
-        }
-    },
-    "连续点击过剧情！！！": {
-        "recognition": {
-            "type": "DirectHit",
-            "param": {
-                "roi": [
-                    1004,
-                    379,
-                    48,
-                    62
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "repeat": 12,
-        "repeat_delay": 200,
-        "next": [
-            "剧情对话"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 4984,
-                "y": 726
-            }
-        }
-    },
-    "剧情对话": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "剧情对话.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "连续点击过剧情！！！_副本1"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5254,
-                "y": 763
-            }
-        }
-    },
-    "连续点击过剧情！！！_副本1": {
-        "recognition": {
-            "type": "DirectHit",
-            "param": {
-                "roi": [
-                    1004,
-                    379,
-                    48,
-                    62
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "repeat": 12,
-        "repeat_delay": 200,
-        "next": [
-            "点击取名"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5520,
-                "y": 711
-            }
-        }
-    },
-    "点击取名": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "取名.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "输入名字"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5835,
-                "y": 763
-            }
-        }
-    },
-    "输入名字": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "输入名字.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "InputText",
-            "param": {
-                "input_text": "xxx"
-            }
-        },
-        "next": [
-            "确认名字"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 6125,
-                "y": 736
-            }
-        }
-    },
-    "确认名字": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "确认名字.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "再次确认"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 6385,
-                "y": 763
-            }
-        }
-    },
-    "再次确认": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "再次确认.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "点击列表"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 6645,
-                "y": 763
-            }
-        }
-    },
-    "点击列表": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "点击列表.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "跳过剧情"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 6909,
-                "y": 763
-            }
-        }
-    },
-    "跳过剧情": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "跳过剧情.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "确认跳过"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 7165,
-                "y": 763
-            }
-        }
-    },
-    "确认跳过": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "确认跳过.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "跳过教学"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 7425,
-                "y": 763
-            }
-        }
-    },
-    "跳过教学": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "跳过教学.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "确认跳过教学"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 7685,
-                "y": 763
-            }
-        }
-    },
-    "确认跳过教学": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "确认跳过教学.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "打开邮箱"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 7951,
-                "y": 763
-            }
-        }
-    },
-    "打开邮箱": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "打开邮箱.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "全部领取"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 8246,
-                "y": 763
-            }
-        }
-    },
-    "全部领取": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "全部领取.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "点一下"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 8515,
-                "y": 763
-            }
-        }
-    },
-    "点一下": {
-        "recognition": {
-            "type": "DirectHit",
-            "param": {
-                "roi": [
-                    975,
-                    671,
-                    41,
-                    33
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "关掉邮箱"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 8775,
-                "y": 815
-            }
-        }
-    },
-    "关掉邮箱": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "关掉邮箱.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "打开商店"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 9048,
-                "y": 763
-            }
-        }
-    },
-    "打开商店": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "打开商店.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "商店第二个"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 4771,
-                "y": 1556
-            }
-        }
-    },
-    "商店第二个": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "商店第二个.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "下滑"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5082,
-                "y": 1552
             }
         }
     },
@@ -950,47 +159,666 @@
             }
         }
     },
-    "购买绿券": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "购买绿券.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
+    "任务开始": {
+        "post_delay": 200,
         "next": [
-            "领取10钻"
+            "识别角色1",
+            "识别角色1失败"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 5652,
-                "y": 1589
+                "x": 4380,
+                "y": -155
             }
         }
     },
-    "领取10钻": {
+    "全部领取": {
         "recognition": {
             "type": "TemplateMatch",
             "param": {
                 "template": [
-                    "领取10钻.png"
+                    "全部领取.png"
                 ]
             }
         },
         "action": {
             "type": "Click"
         },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
         "next": [
-            "点一下1"
+            "新建节点80"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 5912,
-                "y": 1589
+                "x": 8515,
+                "y": 763
+            }
+        }
+    },
+    "关掉邮箱": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "关掉邮箱.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "打开商店"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 9089,
+                "y": 745
+            }
+        }
+    },
+    "关闭公告": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "关闭公告.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "打开菜单_副本1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7494,
+                "y": 2370
+            }
+        }
+    },
+    "关闭活动": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "关闭活动.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "focus": "",
+        "next": [
+            "关闭公告"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7234,
+                "y": 2370
+            }
+        }
+    },
+    "再次确认": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "再次确认.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 200,
+        "next": [
+            "点击列表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6645,
+                "y": 763
+            }
+        }
+    },
+    "删除数据": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    848,
+                    512,
+                    167,
+                    40
+                ],
+                "template": [
+                    "删除数据.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "确认删除"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7559,
+                "y": -483
+            }
+        }
+    },
+    "剧情对话": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "剧情对话.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 200,
+        "next": [
+            "连续点击过剧情_副本1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5254,
+                "y": 763
+            }
+        }
+    },
+    "同意条款": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "同意条款.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 200,
+        "next": [
+            "游客登录"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3880,
+                "y": 671
+            }
+        }
+    },
+    "商店第二个": {
+        "recognition": {
+            "type": "DirectHit",
+            "param": {
+                "roi": [
+                    182,
+                    414,
+                    62,
+                    60
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 200,
+        "next": [
+            "下滑"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5150,
+                "y": 1664
+            }
+        }
+    },
+    "回到主页": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "回到主页.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "打开菜单"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6560,
+                "y": -451
+            }
+        }
+    },
+    "回到主页_副本1_副本1": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "回到主页.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "角色仓库"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6846,
+                "y": 3587
+            }
+        }
+    },
+    "回到主页_副本2": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "回到主页.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "关闭活动"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6984,
+                "y": 2370
+            }
+        }
+    },
+    "打开商店": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "打开商店.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "商店第二个"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4889,
+                "y": 1626
+            }
+        }
+    },
+    "打开红券": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "打开红券.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "点击打开_副本1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5782,
+                "y": 3575
+            }
+        }
+    },
+    "打开绿券": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "打开绿券.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "点击打开"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5786,
+                "y": 2928
+            }
+        }
+    },
+    "打开背包": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "打开背包.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "打开绿券"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 8022,
+                "y": 2370
+            }
+        }
+    },
+    "打开菜单": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "打开菜单.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "打开设置"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6819,
+                "y": -451
+            }
+        }
+    },
+    "打开菜单_副本1": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "打开菜单.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "打开背包"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7764,
+                "y": 2370
+            }
+        }
+    },
+    "打开蓝券": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "打开蓝券.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "点击打开_副本2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5784,
+                "y": 3274
+            }
+        }
+    },
+    "打开设置": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    566,
+                    233,
+                    149,
+                    135
+                ],
+                "template": [
+                    "打开设置.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "账户"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7079,
+                "y": -483
+            }
+        }
+    },
+    "打开邮箱": {
+        "recognition": {
+            "type": "DirectHit",
+            "param": {
+                "roi": [
+                    1162,
+                    29,
+                    29,
+                    25
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "全部领取"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 8246,
+                "y": 763
+            }
+        }
+    },
+    "捏脸进入游戏": {
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    671,
+                    350,
+                    32,
+                    40
+                ],
+                "end": [
+                    [
+                        447,
+                        350,
+                        51,
+                        46
+                    ]
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "连续点击过剧情"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4705,
+                "y": 774
+            }
+        }
+    },
+    "新建节点80": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "识别奖励.png"
+                ]
+            }
+        },
+        "pre_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "点一下"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 8682,
+                "y": 1121
+            }
+        }
+    },
+    "新建节点80_副本1": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "识别购买蓝券成功.png"
+                ]
+            }
+        },
+        "pre_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "点一下2_副本3"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6560,
+                "y": 2677
+            }
+        }
+    },
+    "游客登录": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    506,
+                    430,
+                    268,
+                    40
+                ],
+                "template": [
+                    "游客登陆.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "确认登陆"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4158,
+                "y": 763
+            }
+        }
+    },
+    "点一下": {
+        "recognition": {
+            "type": "DirectHit",
+            "param": {
+                "roi": [
+                    975,
+                    671,
+                    41,
+                    33
+                ]
+            }
+        },
+        "pre_wait_freezes": 500,
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "关掉邮箱"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 8800,
+                "y": 772
             }
         }
     },
@@ -1009,6 +837,8 @@
         "action": {
             "type": "Click"
         },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
         "next": [
             "确认购买1"
         ],
@@ -1016,97 +846,6 @@
             "position": {
                 "x": 6178,
                 "y": 1607
-            }
-        }
-    },
-    "确认购买1": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "确认购买1.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "点一下2"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 6438,
-                "y": 1607
-            }
-        }
-    },
-    "点一下2": {
-        "recognition": {
-            "type": "DirectHit",
-            "param": {
-                "roi": [
-                    975,
-                    671,
-                    41,
-                    33
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "购买红券"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 6693,
-                "y": 1626
-            }
-        }
-    },
-    "购买红券": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "购买红券.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "领取10钻_副本1"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5659,
-                "y": 1994
-            }
-        }
-    },
-    "领取10钻_副本1": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "领取10钻.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "点一下1_副本1"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5927,
-                "y": 1993
             }
         }
     },
@@ -1125,6 +864,8 @@
         "action": {
             "type": "Click"
         },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
         "next": [
             "确认购买2"
         ],
@@ -1132,97 +873,6 @@
             "position": {
                 "x": 6185,
                 "y": 2010
-            }
-        }
-    },
-    "确认购买2": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "确认购买1.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "点一下2_副本2"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 6443,
-                "y": 1989
-            }
-        }
-    },
-    "点一下2_副本2": {
-        "recognition": {
-            "type": "DirectHit",
-            "param": {
-                "roi": [
-                    975,
-                    671,
-                    41,
-                    33
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "购买蓝券"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 6706,
-                "y": 2006
-            }
-        }
-    },
-    "购买蓝券": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "购买蓝券.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "领取10钻3"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5662,
-                "y": 2366
-            }
-        }
-    },
-    "领取10钻3": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "领取10钻.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "点一下1_副本3"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5929,
-                "y": 2365
             }
         }
     },
@@ -1241,6 +891,8 @@
         "action": {
             "type": "Click"
         },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
         "next": [
             "确认购买3"
         ],
@@ -1248,6 +900,60 @@
             "position": {
                 "x": 6185,
                 "y": 2381
+            }
+        }
+    },
+    "点一下2": {
+        "recognition": {
+            "type": "DirectHit",
+            "param": {
+                "roi": [
+                    975,
+                    671,
+                    41,
+                    33
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "购买红券"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6693,
+                "y": 1626
+            }
+        }
+    },
+    "点一下2_副本2": {
+        "recognition": {
+            "type": "DirectHit",
+            "param": {
+                "roi": [
+                    975,
+                    671,
+                    41,
+                    33
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "购买蓝券"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6706,
+                "y": 2006
             }
         }
     },
@@ -1266,8 +972,10 @@
         "action": {
             "type": "Click"
         },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
         "next": [
-            "回到主页_副本1"
+            "回到主页_副本2"
         ],
         "$__mpe_code": {
             "position": {
@@ -1276,157 +984,130 @@
             }
         }
     },
-    "确认购买3": {
+    "点一下_副本1": {
         "recognition": {
             "type": "TemplateMatch",
             "param": {
                 "template": [
-                    "确认购买1.png"
+                    "点一下.png"
                 ]
             }
         },
         "action": {
             "type": "Click"
         },
+        "repeat": 4,
+        "repeat_delay": 200,
+        "post_wait_freezes": 500,
+        "post_delay": 200,
         "next": [
-            "点一下2_副本3"
+            "打开蓝券"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 6455,
-                "y": 2346
+                "x": 6571,
+                "y": 2913
             }
         }
     },
-    "回到主页_副本1": {
+    "点一下_副本1_副本1": {
         "recognition": {
             "type": "TemplateMatch",
             "param": {
                 "template": [
-                    "回到主页.png"
+                    "点一下.png"
                 ]
             }
         },
         "action": {
             "type": "Click"
         },
+        "repeat": 4,
+        "repeat_delay": 200,
+        "post_wait_freezes": 500,
+        "post_delay": 200,
         "next": [
-            "关闭活动"
+            "回到主页_副本1_副本1"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 6984,
-                "y": 2370
+                "x": 6567,
+                "y": 3577
             }
         }
     },
-    "关闭活动": {
+    "点一下_副本1_副本2": {
         "recognition": {
             "type": "TemplateMatch",
             "param": {
                 "template": [
-                    "关闭活动.png"
+                    "点一下.png"
                 ]
             }
         },
         "action": {
             "type": "Click"
         },
+        "repeat": 4,
+        "repeat_delay": 200,
+        "post_wait_freezes": 500,
+        "post_delay": 200,
         "next": [
-            "关闭公告"
+            "打开红券"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 7234,
-                "y": 2370
+                "x": 6569,
+                "y": 3260
             }
         }
     },
-    "关闭公告": {
+    "点击列表": {
         "recognition": {
-            "type": "TemplateMatch",
+            "type": "DirectHit",
             "param": {
-                "template": [
-                    "关闭公告.png"
+                "roi": [
+                    1213,
+                    14,
+                    40,
+                    51
                 ]
             }
         },
         "action": {
             "type": "Click"
         },
+        "post_delay": 200,
         "next": [
-            "打开菜单_副本1"
+            "跳过剧情"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 7494,
-                "y": 2370
+                "x": 6909,
+                "y": 763
             }
         }
     },
-    "打开菜单_副本1": {
+    "点击取名": {
         "recognition": {
             "type": "TemplateMatch",
             "param": {
                 "template": [
-                    "打开菜单.png"
+                    "取名.png"
                 ]
             }
         },
         "action": {
             "type": "Click"
         },
+        "post_delay": 200,
         "next": [
-            "打开背包"
+            "输入名字！！！"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 7764,
-                "y": 2370
-            }
-        }
-    },
-    "打开背包": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "打开背包.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "打开绿券"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 8022,
-                "y": 2370
-            }
-        }
-    },
-    "打开绿券": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "打开绿券.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "点击打开"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5786,
-                "y": 2928
+                "x": 5835,
+                "y": 763
             }
         }
     },
@@ -1442,6 +1123,7 @@
         "action": {
             "type": "Click"
         },
+        "post_delay": 200,
         "next": [
             "等待"
         ],
@@ -1449,67 +1131,6 @@
             "position": {
                 "x": 6046,
                 "y": 2928
-            }
-        }
-    },
-    "等待": {
-        "timeout": 20000,
-        "next": [
-            "点一下_副本1"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 6306,
-                "y": 2928
-            }
-        }
-    },
-    "点一下_副本1": {
-        "recognition": {
-            "type": "DirectHit",
-            "param": {
-                "roi": [
-                    975,
-                    671,
-                    41,
-                    33
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "repeat": 4,
-        "repeat_delay": 200,
-        "next": [
-            "打开蓝券"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 6571,
-                "y": 2913
-            }
-        }
-    },
-    "打开红券": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "打开红券.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "点击打开_副本1"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5782,
-                "y": 3575
             }
         }
     },
@@ -1525,6 +1146,7 @@
         "action": {
             "type": "Click"
         },
+        "post_delay": 200,
         "next": [
             "等待_副本1"
         ],
@@ -1532,67 +1154,6 @@
             "position": {
                 "x": 6046,
                 "y": 3573
-            }
-        }
-    },
-    "等待_副本1": {
-        "timeout": 20000,
-        "next": [
-            "点一下_副本1_副本1"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 6305,
-                "y": 3582
-            }
-        }
-    },
-    "点一下_副本1_副本1": {
-        "recognition": {
-            "type": "DirectHit",
-            "param": {
-                "roi": [
-                    975,
-                    671,
-                    41,
-                    33
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "repeat": 4,
-        "repeat_delay": 200,
-        "next": [
-            "回到主页_副本1_副本1"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 6567,
-                "y": 3577
-            }
-        }
-    },
-    "打开蓝券": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "template": [
-                    "打开蓝券.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Click"
-        },
-        "next": [
-            "点击打开_副本2"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 5784,
-                "y": 3274
             }
         }
     },
@@ -1608,6 +1169,7 @@
         "action": {
             "type": "Click"
         },
+        "post_delay": 200,
         "next": [
             "等待_副本2"
         ],
@@ -1618,19 +1180,202 @@
             }
         }
     },
-    "等待_副本2": {
-        "timeout": 20000,
+    "确认删除": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    671,
+                    530,
+                    192,
+                    48
+                ],
+                "template": [
+                    "确认删除.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
         "next": [
-            "点一下_副本1_副本2"
+            "等待一会"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 6304,
-                "y": 3274
+                "x": 7819,
+                "y": -483
             }
         }
     },
-    "点一下_副本1_副本2": {
+    "确认名字": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "确认名字.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 200,
+        "next": [
+            "再次确认"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6385,
+                "y": 763
+            }
+        }
+    },
+    "确认登陆": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "确认登陆.png"
+                ]
+            }
+        },
+        "pre_wait_freezes": 500,
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 200,
+        "next": [
+            "识别主界面"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4427,
+                "y": 763
+            }
+        }
+    },
+    "确认购买1": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "确认购买1.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "点一下2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6438,
+                "y": 1607
+            }
+        }
+    },
+    "确认购买2": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "确认购买1.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "点一下2_副本2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6443,
+                "y": 1989
+            }
+        }
+    },
+    "确认购买3": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "确认购买1.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 200,
+        "next": [
+            "新建节点80_副本1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6455,
+                "y": 2346
+            }
+        }
+    },
+    "确认跳过": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "确认跳过.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 200,
+        "next": [
+            "跳过教学"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7425,
+                "y": 763
+            }
+        }
+    },
+    "确认跳过教学": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "确认跳过教学.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "打开邮箱"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7951,
+                "y": 763
+            }
+        }
+    },
+    "等待": {
         "recognition": {
             "type": "DirectHit",
             "param": {
@@ -1645,37 +1390,91 @@
         "action": {
             "type": "Click"
         },
-        "repeat": 4,
+        "repeat": 50,
         "repeat_delay": 200,
         "next": [
-            "打开红券"
+            "点一下_副本1"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 6569,
-                "y": 3260
+                "x": 6306,
+                "y": 2928
             }
         }
     },
-    "回到主页_副本1_副本1": {
+    "等待_副本1": {
         "recognition": {
-            "type": "TemplateMatch",
+            "type": "DirectHit",
             "param": {
-                "template": [
-                    "回到主页.png"
+                "roi": [
+                    975,
+                    671,
+                    41,
+                    33
                 ]
             }
         },
         "action": {
             "type": "Click"
         },
+        "repeat": 50,
+        "repeat_delay": 200,
         "next": [
-            "角色仓库"
+            "点一下_副本1_副本1"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 6846,
-                "y": 3587
+                "x": 6305,
+                "y": 3582
+            }
+        }
+    },
+    "等待_副本2": {
+        "recognition": {
+            "type": "DirectHit",
+            "param": {
+                "roi": [
+                    975,
+                    671,
+                    41,
+                    33
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 50,
+        "repeat_delay": 200,
+        "next": [
+            "点一下_副本1_副本2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6304,
+                "y": 3274
+            }
+        }
+    },
+    "等待一会": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "识别回到主页.png"
+                ]
+            }
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "timeout": 15000,
+        "next": [
+            "同意条款"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 8072,
+                "y": -486
             }
         }
     },
@@ -1691,8 +1490,10 @@
         "action": {
             "type": "Click"
         },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
         "next": [
-            "识别角色1"
+            "任务开始"
         ],
         "$__mpe_code": {
             "position": {
@@ -1701,25 +1502,467 @@
             }
         }
     },
-    "1+2": {
-        "action": {
-            "type": "StopTask"
+    "识别主界面": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "识别主界面.png"
+                ]
+            }
         },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 4,
+        "repeat_delay": 200,
+        "post_delay": 200,
+        "next": [
+            "捏脸进入游戏"
+        ],
         "$__mpe_code": {
             "position": {
-                "x": 5579,
-                "y": -694
+                "x": 4578,
+                "y": 1110
             }
         }
     },
-    "1+3": {
-        "action": {
-            "type": "StopTask"
+    "识别角色1": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "角色2.png",
+                    "角色1.png",
+                    "角色3.png"
+                ]
+            }
         },
+        "timeout": 5000,
+        "focus": "",
+        "next": [
+            "识别角色1成功进入or"
+        ],
         "$__mpe_code": {
             "position": {
-                "x": 5586,
-                "y": -501
+                "x": 4755,
+                "y": -398
+            }
+        }
+    },
+    "识别角色1失败": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "识别失败随意图像.png"
+                ]
+            }
+        },
+        "focus": "",
+        "next": [
+            "识别角色1失败进入and"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4763,
+                "y": 37
+            }
+        }
+    },
+    "识别角色1失败进入and": {
+        "recognition": {
+            "type": "And",
+            "param": {
+                "all_of": [
+                    "识别角色2",
+                    "识别角色3"
+                ]
+            }
+        },
+        "timeout": 5000,
+        "next": [
+            "and完成"
+        ],
+        "on_error": [
+            "回到主页"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5049,
+                "y": 18
+            }
+        }
+    },
+    "识别角色1成功进入or": {
+        "recognition": {
+            "type": "Or",
+            "param": {
+                "any_of": [
+                    "识别角色2",
+                    "识别角色3"
+                ]
+            }
+        },
+        "timeout": 5000,
+        "next": [
+            "or完成"
+        ],
+        "on_error": [
+            "回到主页"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5036,
+                "y": -352
+            }
+        }
+    },
+    "识别角色2": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "角色1.png",
+                    "角色2.png",
+                    "角色3.png"
+                ]
+            }
+        },
+        "timeout": 5000,
+        "$__mpe_code": {
+            "position": {
+                "x": 5547,
+                "y": -445
+            }
+        }
+    },
+    "识别角色3": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "角色1.png",
+                    "角色2.png",
+                    "角色3.png"
+                ]
+            }
+        },
+        "timeout": 5000,
+        "$__mpe_code": {
+            "position": {
+                "x": 5557,
+                "y": -54
+            }
+        }
+    },
+    "账户": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    988,
+                    124,
+                    168,
+                    51
+                ],
+                "template": [
+                    "账户.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "删除数据"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7320,
+                "y": -483
+            }
+        }
+    },
+    "购买红券": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "购买红券.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 300,
+        "post_delay": 200,
+        "next": [
+            "领取10钻_副本1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5659,
+                "y": 1994
+            }
+        }
+    },
+    "购买绿券": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "购买绿券.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 300,
+        "post_delay": 200,
+        "next": [
+            "领取10钻"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5652,
+                "y": 1589
+            }
+        }
+    },
+    "购买蓝券": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "购买蓝券.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 300,
+        "post_delay": 200,
+        "next": [
+            "领取10钻3"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5662,
+                "y": 2366
+            }
+        }
+    },
+    "跳过剧情": {
+        "recognition": {
+            "type": "DirectHit",
+            "param": {
+                "roi": [
+                    1213,
+                    89,
+                    43,
+                    49
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 200,
+        "next": [
+            "确认跳过"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7165,
+                "y": 763
+            }
+        }
+    },
+    "跳过教学": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "跳过教学.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "确认跳过教学"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7685,
+                "y": 763
+            }
+        }
+    },
+    "输入名字！！！": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "输入名字2.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "ClickKey",
+            "param": {
+                "key": [
+                    52,
+                    52,
+                    52
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "确认名字"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6117,
+                "y": 730
+            }
+        }
+    },
+    "连续点击过剧情": {
+        "recognition": {
+            "type": "DirectHit",
+            "param": {
+                "roi": [
+                    1004,
+                    379,
+                    48,
+                    62
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 50,
+        "repeat_delay": 200,
+        "post_delay": 200,
+        "next": [
+            "剧情对话"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 4984,
+                "y": 726
+            }
+        }
+    },
+    "连续点击过剧情_副本1": {
+        "recognition": {
+            "type": "DirectHit",
+            "param": {
+                "roi": [
+                    1004,
+                    379,
+                    48,
+                    62
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "repeat": 50,
+        "repeat_delay": 200,
+        "post_delay": 200,
+        "next": [
+            "点击取名"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5520,
+                "y": 711
+            }
+        }
+    },
+    "领取10钻": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "领取10钻.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "点一下1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5912,
+                "y": 1589
+            }
+        }
+    },
+    "领取10钻3": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "领取10钻.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "点一下1_副本3"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5929,
+                "y": 2365
+            }
+        }
+    },
+    "领取10钻_副本1": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "领取10钻.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_wait_freezes": 500,
+        "post_delay": 200,
+        "next": [
+            "点一下1_副本1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 5927,
+                "y": 1993
             }
         }
     }
