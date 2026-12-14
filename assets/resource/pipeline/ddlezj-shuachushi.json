@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1797151954886,
+            "lastSyncTime": 1797239244432,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "C:\\Users\\Null\\DudulianShuachushi\\assets\\resource\\pipeline\\ddlezj-shuachushi.json",
             "savedViewport": {
-                "x": -2927,
-                "y": 324,
-                "zoom": 0.8
+                "x": -477,
+                "y": 401,
+                "zoom": 0.2
             },
             "filename": "ddlezj-shuachushi",
             "version": "v2.1.3"
@@ -41,7 +41,9 @@
                 "关掉邮箱",
                 "同意条款",
                 "捏脸进入游戏",
+                "游客登录",
                 "点一下",
+                "确认登陆",
                 "输入名字！！！"
             ],
             "width": 5548,
@@ -57,15 +59,25 @@
             "color": "blue",
             "childrenLabels": [
                 "回到主页_副本1_副本1",
+                "打开红券",
+                "打开绿券",
+                "打开蓝券",
+                "游客登录_副本1_副本1_副本1_副本1_副本1",
+                "游客登录_副本1_副本2",
+                "游客登录_副本1_副本2_副本1",
+                "游客登录_副本1_副本2_副本1_副本1",
                 "点一下_副本1",
                 "点一下_副本1_副本1",
                 "点一下_副本1_副本2",
+                "点击打开",
+                "点击打开_副本1",
+                "点击打开_副本2",
                 "等待",
-                "等待_副本1",
-                "等待_副本2",
                 "等待15-20s",
                 "等待15-20s_副本1",
-                "等待15-20s_副本2"
+                "等待15-20s_副本2",
+                "等待_副本1",
+                "等待_副本2"
             ],
             "width": 1680,
             "height": 1013
@@ -74,8 +86,8 @@
     "$__mpe_group_识别双彩_ddlezj-shuachushi": {
         "$__mpe_code": {
             "position": {
-                "x": 4035,
-                "y": -855
+                "x": 3821,
+                "y": -806
             },
             "color": "purple",
             "childrenLabels": [
@@ -102,7 +114,8 @@
             "color": "green",
             "childrenLabels": [
                 "商店第二个",
-                "打开商店"
+                "打开商店",
+                "游客登录_副本1_副本1_副本1_副本1"
             ],
             "width": 3603,
             "height": 1184
@@ -117,8 +130,8 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 5100,
-                "y": -763
+                "x": 4886,
+                "y": -714
             }
         }
     },
@@ -131,8 +144,8 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 5111,
-                "y": -377
+                "x": 4897,
+                "y": -328
             }
         }
     },
@@ -145,8 +158,8 @@
         },
         "$__mpe_code": {
             "position": {
-                "x": 5110,
-                "y": -8
+                "x": 4896,
+                "y": 41
             }
         }
     },
@@ -194,8 +207,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 4097,
-                "y": -98
+                "x": 3883,
+                "y": -49
             }
         }
     },
@@ -259,7 +272,6 @@
         "action": {
             "type": "Click"
         },
-        "post_wait_freezes": 500,
         "post_delay": 200,
         "next": [
             "打开菜单_副本1"
@@ -287,7 +299,7 @@
         "post_delay": 200,
         "focus": "",
         "next": [
-            "关闭公告"
+            "游客登录_副本1_副本1_副本1_副本1"
         ],
         "$__mpe_code": {
             "position": {
@@ -311,7 +323,7 @@
         "post_wait_freezes": 300,
         "post_delay": 200,
         "next": [
-            "点击列表"
+            "游客登录_副本1_副本1"
         ],
         "$__mpe_code": {
             "position": {
@@ -387,7 +399,7 @@
         },
         "post_delay": 200,
         "next": [
-            "游客登录"
+            "游客登录_副本1"
         ],
         "$__mpe_code": {
             "position": {
@@ -485,7 +497,7 @@
         "post_wait_freezes": 500,
         "post_delay": 200,
         "next": [
-            "关闭活动"
+            "游客登录_副本1_副本1_副本1_副本1_副本1"
         ],
         "$__mpe_code": {
             "position": {
@@ -537,8 +549,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 5782,
-                "y": 3575
+                "x": 5484,
+                "y": 3573
             }
         }
     },
@@ -561,8 +573,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 5786,
-                "y": 2928
+                "x": 5488,
+                "y": 2926
             }
         }
     },
@@ -657,8 +669,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 5784,
-                "y": 3274
+                "x": 5486,
+                "y": 3272
             }
         }
     },
@@ -683,7 +695,7 @@
         "post_wait_freezes": 500,
         "post_delay": 200,
         "next": [
-            "账户"
+            "等待一会_识别设置"
         ],
         "$__mpe_code": {
             "position": {
@@ -707,10 +719,9 @@
         "action": {
             "type": "Click"
         },
-        "post_wait_freezes": 500,
         "post_delay": 200,
         "next": [
-            "全部领取"
+            "游客登录_副本1_副本1_副本1_副本1_副本2_副本1"
         ],
         "$__mpe_code": {
             "position": {
@@ -794,16 +805,13 @@
     },
     "游客登录": {
         "recognition": {
-            "type": "TemplateMatch",
+            "type": "DirectHit",
             "param": {
                 "roi": [
                     506,
                     430,
                     268,
                     40
-                ],
-                "template": [
-                    "游客登陆.png"
                 ]
             }
         },
@@ -817,8 +825,225 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 4158,
-                "y": 763
+                "x": 4157,
+                "y": 708
+            }
+        }
+    },
+    "游客登录_副本1": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "识别登录方式.png"
+                ]
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "游客登录"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3989,
+                "y": 1076
+            }
+        }
+    },
+    "游客登录_副本1_副本1": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "识别跳过剧情.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Shell",
+            "param": {
+                "cmd": "sleep 1"
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "点击列表"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6793,
+                "y": 1097
+            }
+        }
+    },
+    "游客登录_副本1_副本1_副本1": {
+        "action": {
+            "type": "Shell",
+            "param": {
+                "cmd": "sleep 2"
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "跳过剧情"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7073,
+                "y": 1052
+            }
+        }
+    },
+    "游客登录_副本1_副本1_副本1_副本1": {
+        "action": {
+            "type": "Shell",
+            "param": {
+                "cmd": "sleep 1"
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "关闭公告"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7387,
+                "y": 2691
+            }
+        }
+    },
+    "游客登录_副本1_副本1_副本1_副本1_副本1": {
+        "action": {
+            "type": "Shell",
+            "param": {
+                "cmd": "sleep 1"
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "关闭活动"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7094,
+                "y": 2713
+            }
+        }
+    },
+    "游客登录_副本1_副本1_副本1_副本1_副本2": {
+        "action": {
+            "type": "Shell",
+            "param": {
+                "cmd": "sleep 1"
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "打开邮箱"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 8084,
+                "y": 1105
+            }
+        }
+    },
+    "游客登录_副本1_副本1_副本1_副本1_副本2_副本1": {
+        "action": {
+            "type": "Shell",
+            "param": {
+                "cmd": "sleep 1"
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "全部领取"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 8390,
+                "y": 1104
+            }
+        }
+    },
+    "游客登录_副本1_副本2": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    98,
+                    373,
+                    27,
+                    27
+                ],
+                "template": [
+                    "识别角色招募结束.png"
+                ]
+            }
+        },
+        "post_delay": 200,
+        "timeout": 3000,
+        "next": [
+            "等待_副本2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6356,
+                "y": 3252
+            }
+        }
+    },
+    "游客登录_副本1_副本2_副本1": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    98,
+                    373,
+                    27,
+                    27
+                ],
+                "template": [
+                    "识别角色招募结束.png"
+                ]
+            }
+        },
+        "post_delay": 200,
+        "timeout": 3000,
+        "next": [
+            "等待_副本1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6353,
+                "y": 3573
+            }
+        }
+    },
+    "游客登录_副本1_副本2_副本1_副本1": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    98,
+                    373,
+                    27,
+                    27
+                ],
+                "template": [
+                    "识别角色招募结束.png"
+                ]
+            }
+        },
+        "post_delay": 200,
+        "timeout": 3000,
+        "next": [
+            "等待"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6355,
+                "y": 2901
             }
         }
     },
@@ -1024,8 +1249,8 @@
         "action": {
             "type": "Click"
         },
-        "repeat": 4,
-        "repeat_delay": 200,
+        "repeat": 2,
+        "repeat_delay": 400,
         "post_wait_freezes": 500,
         "post_delay": 200,
         "next": [
@@ -1050,8 +1275,8 @@
         "action": {
             "type": "Click"
         },
-        "repeat": 4,
-        "repeat_delay": 200,
+        "repeat": 2,
+        "repeat_delay": 400,
         "post_wait_freezes": 500,
         "post_delay": 200,
         "next": [
@@ -1076,8 +1301,8 @@
         "action": {
             "type": "Click"
         },
-        "repeat": 4,
-        "repeat_delay": 200,
+        "repeat": 2,
+        "repeat_delay": 400,
         "post_wait_freezes": 500,
         "post_delay": 200,
         "next": [
@@ -1107,7 +1332,7 @@
         },
         "post_delay": 200,
         "next": [
-            "跳过剧情"
+            "游客登录_副本1_副本1_副本1"
         ],
         "$__mpe_code": {
             "position": {
@@ -1151,15 +1376,14 @@
         "action": {
             "type": "Click"
         },
-        "post_wait_freezes": 300,
         "post_delay": 200,
         "next": [
             "等待15-20s_副本2"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 6046,
-                "y": 2928
+                "x": 5748,
+                "y": 2926
             }
         }
     },
@@ -1175,15 +1399,14 @@
         "action": {
             "type": "Click"
         },
-        "post_wait_freezes": 300,
         "post_delay": 200,
         "next": [
             "等待15-20s"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 6046,
-                "y": 3573
+                "x": 5748,
+                "y": 3571
             }
         }
     },
@@ -1199,15 +1422,14 @@
         "action": {
             "type": "Click"
         },
-        "post_wait_freezes": 300,
         "post_delay": 200,
         "next": [
             "等待15-20s_副本1"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 6044,
-                "y": 3274
+                "x": 5746,
+                "y": 3272
             }
         }
     },
@@ -1283,8 +1505,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 4427,
-                "y": 763
+                "x": 4404,
+                "y": 751
             }
         }
     },
@@ -1394,10 +1616,9 @@
         "action": {
             "type": "Click"
         },
-        "post_wait_freezes": 500,
         "post_delay": 200,
         "next": [
-            "打开邮箱"
+            "游客登录_副本1_副本1_副本1_副本1_副本2"
         ],
         "$__mpe_code": {
             "position": {
@@ -1418,13 +1639,10 @@
                 ]
             }
         },
-        "pre_wait_freezes": 300,
         "pre_delay": 200,
         "action": {
             "type": "Click"
         },
-        "repeat": 10,
-        "repeat_delay": 200,
         "next": [
             "点一下_副本1"
         ],
@@ -1432,6 +1650,60 @@
             "position": {
                 "x": 6676,
                 "y": 2928
+            }
+        }
+    },
+    "等待15-20s": {
+        "action": {
+            "type": "Shell",
+            "param": {
+                "cmd": "sleep 12"
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "游客登录_副本1_副本2_副本1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6034,
+                "y": 3596
+            }
+        }
+    },
+    "等待15-20s_副本1": {
+        "action": {
+            "type": "Shell",
+            "param": {
+                "cmd": "sleep 12"
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "游客登录_副本1_副本2"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6035,
+                "y": 3286
+            }
+        }
+    },
+    "等待15-20s_副本2": {
+        "action": {
+            "type": "Shell",
+            "param": {
+                "cmd": "sleep 12"
+            }
+        },
+        "post_delay": 200,
+        "next": [
+            "游客登录_副本1_副本2_副本1_副本1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 6033,
+                "y": 2951
             }
         }
     },
@@ -1447,13 +1719,10 @@
                 ]
             }
         },
-        "pre_wait_freezes": 300,
         "pre_delay": 200,
         "action": {
             "type": "Click"
         },
-        "repeat": 10,
-        "repeat_delay": 200,
         "next": [
             "点一下_副本1_副本1"
         ],
@@ -1476,13 +1745,10 @@
                 ]
             }
         },
-        "pre_wait_freezes": 300,
         "pre_delay": 200,
         "action": {
             "type": "Click"
         },
-        "repeat": 10,
-        "repeat_delay": 200,
         "next": [
             "点一下_副本1_副本2"
         ],
@@ -1504,7 +1770,6 @@
         },
         "post_wait_freezes": 500,
         "post_delay": 200,
-        "timeout": 15000,
         "next": [
             "同意条款"
         ],
@@ -1512,6 +1777,33 @@
             "position": {
                 "x": 8072,
                 "y": -486
+            }
+        }
+    },
+    "等待一会_识别设置": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "识别设置.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Shell",
+            "param": {
+                "cmd": "sleep 1"
+            }
+        },
+        "post_delay": 200,
+        "timeout": 15000,
+        "next": [
+            "账户"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 7209,
+                "y": -111
             }
         }
     },
@@ -1549,11 +1841,11 @@
             }
         },
         "action": {
-            "type": "Click"
+            "type": "Shell",
+            "param": {
+                "cmd": "sleep 8"
+            }
         },
-        "repeat": 4,
-        "repeat_delay": 200,
-        "post_delay": 5000,
         "next": [
             "捏脸进入游戏"
         ],
@@ -1582,8 +1874,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 4439,
-                "y": -559
+                "x": 4225,
+                "y": -510
             }
         }
     },
@@ -1606,8 +1898,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 4431,
-                "y": 82
+                "x": 4217,
+                "y": 131
             }
         }
     },
@@ -1630,8 +1922,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 4793,
-                "y": -746
+                "x": 4579,
+                "y": -697
             }
         }
     },
@@ -1654,8 +1946,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 4784,
-                "y": 84
+                "x": 4570,
+                "y": 133
             }
         }
     },
@@ -1678,23 +1970,20 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 4802,
-                "y": -376
+                "x": 4588,
+                "y": -327
             }
         }
     },
     "账户": {
         "recognition": {
-            "type": "TemplateMatch",
+            "type": "DirectHit",
             "param": {
                 "roi": [
                     988,
                     124,
                     168,
                     51
-                ],
-                "template": [
-                    "账户.png"
                 ]
             }
         },
@@ -1908,7 +2197,7 @@
         "action": {
             "type": "Click"
         },
-        "repeat": 50,
+        "repeat": 20,
         "repeat_delay": 200,
         "post_delay": 200,
         "next": [
@@ -1990,60 +2279,6 @@
             "position": {
                 "x": 5927,
                 "y": 1993
-            }
-        }
-    },
-    "等待15-20s": {
-        "action": {
-            "type": "Shell",
-            "param": {
-                "cmd": "sleep 15"
-            }
-        },
-        "post_delay": 200,
-        "next": [
-            "等待_副本1"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 6360,
-                "y": 3609
-            }
-        }
-    },
-    "等待15-20s_副本1": {
-        "action": {
-            "type": "Shell",
-            "param": {
-                "cmd": "sleep 15"
-            }
-        },
-        "post_delay": 200,
-        "next": [
-            "等待_副本2"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 6366,
-                "y": 3312
-            }
-        }
-    },
-    "等待15-20s_副本2": {
-        "action": {
-            "type": "Shell",
-            "param": {
-                "cmd": "sleep 15"
-            }
-        },
-        "post_delay": 200,
-        "next": [
-            "等待"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 6378,
-                "y": 2979
             }
         }
     }
